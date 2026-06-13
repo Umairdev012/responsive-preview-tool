@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Responsive Preview Tool
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="assets/css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="assets/css/responsive.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="container">
+
+            <div class="logo">
+
+                <h2>
+                    Responsive Preview Tool
+                </h2>
+
+            </div>
+
+            <button
+                id="themeToggle"
+                class="theme-btn">
+
+                🌙
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="container">
+
+            <h1>
+
+                Test Any Website On
+                Every Device
+
+            </h1>
+
+            <p>
+
+                Preview websites in
+                Mobile, Tablet and
+                Desktop layouts instantly.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- URL INPUT -->
+
+    <section class="url-section">
+
+        <div class="container">
+
+            <div class="url-card">
+
+                <input
+                    type="text"
+                    id="websiteURL"
+                    placeholder="https://example.com"
+                >
+
+                <button
+                    id="loadWebsite">
+
+                    Load Website
+
+                </button>
+
+                <button
+                    id="loadProxy"
+                    class="proxy-btn">
+
+                    Load via proxy
+
+                </button>
+
+            </div>
+
+            <p class="url-note">
+                Some websites block embedding in iframes. If loading fails,
+                the tool will automatically try proxy mode. You can also run
+                the proxy server and use "Load via proxy" or open the site directly.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- DEVICE SELECTOR -->
+
+    <section class="device-section">
+
+        <div class="container">
+
+            <div class="device-buttons">
+
+                <button
+                    class="device-btn active"
+                    data-width="375">
+
+                    📱 Mobile
+
+                </button>
+
+                <button
+                    class="device-btn"
+                    data-width="768">
+
+                    📲 Tablet
+
+                </button>
+
+                <button
+                    class="device-btn"
+                    data-width="1440">
+
+                    🖥 Desktop
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PREVIEW -->
+
+    <section class="preview-section">
+
+        <div class="container">
+
+            <div class="preview-toolbar">
+
+                <div class="preview-status-group">
+                    <span id="currentSize">Width: 375px</span>
+                    <span id="previewStatus">Ready</span>
+                </div>
+
+                <div class="preview-actions">
+                    <button id="rotateBtn">Rotate</button>
+                    <button id="captureBtn">Screenshot</button>
+                    <button id="openExternal">Open in new tab</button>
+                </div>
+
+            </div>
+
+            <div
+                id="previewWrapper">
+
+                <iframe
+                    id="previewFrame"
+                    src="about:blank">
+
+                </iframe>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="container">
+
+            <p>
+
+                © 2026 Responsive Preview Tool
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- LIBRARY -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+    <!-- JS FILES -->
+
+    <script src="assets/js/preview.js"></script>
+
+    <script src="assets/js/screenshot.js"></script>
+
+    <script src="assets/js/app.js"></script>
+
+</body>
+
+</html>
